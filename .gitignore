@@ -1,0 +1,6 @@
+bin/
+obj/
+dist/
+.idea/
+# Paths of this computer, see the .csproj
+Directory.Build.props
