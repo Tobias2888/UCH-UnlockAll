@@ -30,6 +30,7 @@
     </ItemGroup>
     <RemoveDir Directories="$(IntermediateOutputPath)package" />
     <Copy SourceFiles="@(PackageFile)" DestinationFolder="$(IntermediateOutputPath)package" />
+    <MakeDir Directories="dist" />
     <ZipDirectory SourceDirectory="$(IntermediateOutputPath)package" DestinationFile="$(MSBuildProjectDirectory)/dist/Tobias-Unlock_All-$(Version).zip" Overwrite="true" />
   </Target>
 
