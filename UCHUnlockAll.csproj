@@ -6,7 +6,7 @@
     <Nullable>disable</Nullable>
     <AssemblyName>UCHUnlockAll</AssemblyName>
     <RootNamespace>UCHUnlockAll</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <DebugType>none</DebugType>
 
     <!-- If yours differ, set them in a Directory.Build.props (ignored by git) or with -p:GameDir=... -p:ProfileDir=... -->
@@ -31,7 +31,7 @@
     <RemoveDir Directories="$(IntermediateOutputPath)package" />
     <Copy SourceFiles="@(PackageFile)" DestinationFolder="$(IntermediateOutputPath)package" />
     <MakeDir Directories="dist" />
-    <ZipDirectory SourceDirectory="$(IntermediateOutputPath)package" DestinationFile="$(MSBuildProjectDirectory)/dist/Tobias-Unlock_All-$(Version).zip" Overwrite="true" />
+    <ZipDirectory SourceDirectory="$(IntermediateOutputPath)package" DestinationFile="$(MSBuildProjectDirectory)/dist/Hofinga-Unlock_All-$(Version).zip" Overwrite="true" />
   </Target>
 
 </Project>

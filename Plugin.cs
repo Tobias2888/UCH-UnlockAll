@@ -5,7 +5,7 @@ using HarmonyLib;
 
 namespace UCHUnlockAll
 {
-    [BepInPlugin("tobias.uch.unlockall", "UCH Unlock All", "1.0.0")]
+    [BepInPlugin("tobias.uch.unlockall", "UCH Unlock All", "1.0.1")]
     public class Plugin : BaseUnityPlugin
     {
         private void Awake()
